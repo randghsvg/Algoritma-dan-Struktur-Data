@@ -248,7 +248,7 @@ int main()
     // Loop ini akan terus berjalan sampai pengguna memilih opsi 9 (Keluar)
     while (1)
     {
-        printf("\nMENU DOUBLY LINKED LIST\n");
+        printf("\nPilih Operasi Doubly Linked List\n");
         printf("1. Insert First\n");
         printf("2. Insert Last\n");
         printf("3. Insert After\n");
@@ -268,13 +268,13 @@ int main()
             printf("Masukkan nilai yang ingin ditambahkan: ");
             scanf("%d", &value);
             insertFirst(&head, value);
-            printf("Sukses menambahkan %d di awal!\n", value);
+            printf("Berhasil menambahkan %d di awal!\n", value);
             break;
         case 2:
             printf("Masukkan nilai yang ingin ditambahkan: ");
             scanf("%d", &value);
             insertLast(&head, value);
-            printf("Sukses menambahkan %d di akhir!\n", value);
+            printf("Berhasil menambahkan %d di akhir!\n", value);
             break;
         case 3:
             printf("Masukkan nilai acuan (key) yang sudah ada di list: ");
@@ -285,11 +285,11 @@ int main()
             break;
         case 4:
             deleteFirst(&head);
-            printf("Sukses menghapus data pertama!\n");
+            printf("Berhasil menghapus data pertama!\n");
             break;
         case 5:
             deleteLast(&head);
-            printf("Sukses menghapus data terakhir!\n");
+            printf("Berhasil menghapus data terakhir!\n");
             break;
         case 6:
             printf("Masukkan nilai (key) yang ingin dihapus: ");
@@ -304,10 +304,10 @@ int main()
             displayBackward(head);
             break;
         case 9:
-            printf("Terima kasih! Program selesai.\n");
+            printf("Terima kasih! Program selesai\n");
             exit(0); // Menghentikan program sepenuhnya
         default:
-            printf("Pilihan tidak valid! Silakan masukkan angka 1-9.\n");
+            printf("Pilihan tidak valid! Silakan masukkan angka 1-9\n");
         }
     }
 
